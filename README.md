@@ -12,3 +12,5 @@ python main.py
 
 O script compara o tempo de execução sequencial com o multithreading
 e imprime os dois tempos no terminal.
+
+Autor: Ian Evangelista
